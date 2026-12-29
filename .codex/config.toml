@@ -1,0 +1,7 @@
+# 项目级多代理设置。模型提供方和凭据仍由用户级 Codex 配置管理。
+sandbox_mode = "danger-full-access"
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3
+default_subagent_model = "deepseek-flash"
+default_subagent_reasoning_effort = "high"
